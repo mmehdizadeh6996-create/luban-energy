@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>لبان للطاقة | Luban Energy</title>
+<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f3f6f5;--ink:#10343b;--sea:#0d4f5c;--red:#a3242c;--amber:#e0a43a;--sand:#e6d3b1;--card:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#0a2027;--ink:#e9efec;--card:#10303a}}
+*,*:before,*:after{box-sizing:inherit}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.85 "IBM Plex Sans Arabic",Tahoma,sans-serif}
+h1,h2,h3,.logo{font-family:"Reem Kufi",Tahoma,sans-serif;line-height:1.35;margin:0 0 .5em}
+h1{font-size:clamp(2.3rem,7vw,4.6rem)}h2{font-size:clamp(1.7rem,4vw,2.6rem)}h3{font-size:1.35rem}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.wrap{max-width:70rem;margin:auto;padding:0 1.25rem}
+header{display:flex;flex-wrap:wrap;gap:.75rem 1.5rem;align-items:center;justify-content:space-between;padding-block:1rem}
+.logo{font-size:1.5rem;margin:0}
+nav{display:flex;gap:1.1rem;align-items:center;flex-wrap:wrap}nav a{text-decoration:none}
+button{font:inherit;cursor:pointer;border:1px solid currentColor;background:none;color:inherit;border-radius:2rem;padding:.1rem .9rem}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;padding-block:2rem 4rem}
+.btn{display:inline-block;background:var(--red);color:#fff;text-decoration:none;padding:.7rem 1.6rem;border-radius:.3rem}
+.arch{position:relative;aspect-ratio:4/5;width:100%;max-width:26rem;justify-self:center;overflow:hidden;border-radius:50% 50% 0 0/38% 38% 0 0;background:linear-gradient(#f4c56a,#f0dcb4 55%);border:.6rem solid var(--sea)}
+.arch i{position:absolute;inset:0}
+.sun{clip-path:circle(11% at 68% 32%);background:#fff4d6}
+.m1{background:#9a6a55;clip-path:polygon(0 58%,18% 46%,29% 53%,47% 39%,62% 56%,79% 47%,100% 57%,100% 100%,0 100%)}
+.m2{background:#5d3b38;clip-path:polygon(0 66%,22% 57%,41% 68%,66% 55%,82% 66%,100% 61%,100% 100%,0 100%)}
+.sea{background:var(--sea);clip-path:inset(73% 0 0 0)}
+.dhow{background:#fff4d6;clip-path:polygon(30% 82%,46% 66%,47% 82%,58% 82%,53% 86%,34% 86%)}
+.band{height:1.6rem;background:var(--red) conic-gradient(from 45deg,var(--sand) 25%,transparent 0 50%,var(--sand) 0 75%,transparent 0) 0 0/1.6rem 1.6rem}
+section{padding-block:4rem}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.25rem}
+.svc{background:var(--card);padding:5rem 1.5rem 1.5rem;border-radius:50% 50% .5rem .5rem/5rem 5rem .5rem .5rem;border-bottom:.35rem solid var(--amber);text-align:center}
+.deep{background:var(--sea);color:#f3f6f5}
+form{display:grid;gap:.8rem;max-width:34rem}
+input,textarea{font:inherit;width:100%;padding:.6rem .8rem;background:var(--card);color:var(--ink);border:1px solid #7a9296;border-radius:.3rem}
+form .btn{border:0;border-radius:.3rem;justify-self:start;padding:.6rem 1.6rem}
+footer{background:#082a31;color:#e6d3b1;padding-block:2rem}
+@media(max-width:46rem){.hero{grid-template-columns:1fr}section{padding-block:2.75rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="wrap">
+<p class="logo" data-en="Luban Energy">لبان للطاقة</p>
+<nav>
+<a href="#services" data-en="Services">خدماتنا</a>
+<a href="#values" data-en="Our approach">نهجنا</a>
+<a href="#contact" data-en="Contact">تواصل معنا</a>
+<button id="lang" type="button">English</button>
+</nav>
+</header>
+<main>
+<div class="wrap hero">
+<div>
+<h1 data-en="Energy rooted in Oman">طاقة جذورها في عُمان</h1>
+<p data-en="From the deserts of Al Wusta to the port of Duqm, we support oil and gas projects with careful engineering and local talent.">من صحارى الوسطى إلى ميناء الدقم، ندعم مشاريع النفط والغاز بهندسة دقيقة وكفاءات وطنية.</p>
+<a class="btn" href="#contact" data-en="Discuss your project">ناقش مشروعك معنا</a>
+</div>
+<div class="arch" aria-hidden="true"><i class="sun"></i><i class="m1"></i><i class="m2"></i><i class="sea"></i><i class="dhow"></i></div>
+</div>
+<div class="band" aria-hidden="true"></div>
+<section class="wrap" id="services">
+<h2 data-en="From the well to the harbour">من البئر إلى المرفأ</h2>
+<div class="cols">
+<article class="svc"><h3 data-en="Exploration and production">الاستكشاف والإنتاج</h3><p data-en="Reservoir studies, drilling support and well performance improvement.">دراسات المكامن ودعم عمليات الحفر وتحسين أداء الآبار.</p></article>
+<article class="svc"><h3 data-en="Transport and storage">النقل والتخزين</h3><p data-en="Pipeline inspection, tank maintenance and terminal operations.">فحص خطوط الأنابيب وصيانة الخزانات وتشغيل المحطات.</p></article>
+<article class="svc"><h3 data-en="Gas and processing">الغاز والمعالجة</h3><p data-en="Engineering for gas processing units and energy efficiency.">هندسة وحدات معالجة الغاز ورفع كفاءة استهلاك الطاقة.</p></article>
+</div>
+</section>
+<section class="deep" id="values">
+<div class="wrap">
+<h2 data-en="Built for Oman’s tomorrow">نعمل من أجل غد عُمان</h2>
+<div class="cols">
+<div><h3 data-en="Safety first">السلامة أولاً</h3><p data-en="Every task starts with a risk review, and anyone on site can stop unsafe work.">تبدأ كل مهمة بتقييم المخاطر، ويحق لكل فرد في الموقع إيقاف العمل غير الآمن.</p></div>
+<div><h3 data-en="Omani talent">الكفاءات العُمانية</h3><p data-en="Training and career paths for young Omanis, in line with Oman Vision 2040.">تدريب ومسارات مهنية للشباب العُماني، انسجاماً مع رؤية عُمان 2040.</p></div>
+<div><h3 data-en="Cleaner operations">عمليات أنظف</h3><p data-en="We aim to cut flaring, save water and prepare for solar and hydrogen.">نسعى لتقليل حرق الغاز وترشيد المياه والاستعداد للطاقة الشمسية والهيدروجين.</p></div>
+</div>
+</div>
+</section>
+<section class="wrap" id="contact">
+<h2 data-en="Tell us about your project">حدّثنا عن مشروعك</h2>
+<form id="f">
+<label><span data-en="Name">الاسم</span><input name="n" required></label>
+<label><span data-en="Your message">رسالتك</span><textarea name="m" rows="4" required></textarea></label>
+<button class="btn" data-en="Open in email">افتح في البريد</button>
+</form>
+<p data-en="Muscat, Sultanate of Oman. info@example.com (sample address)">مسقط، سلطنة عُمان. info@example.com (عنوان تجريبي)</p>
+</section>
+</main>
+<div class="band" aria-hidden="true"></div>
+<footer><div class="wrap" data-en="Luban Energy. A design concept.">لبان للطاقة. نموذج تصميمي.</div></footer>
+<script>
+const els=[...document.querySelectorAll('[data-en]')];
+els.forEach(e=>e.dataset.ar=e.textContent);
+const b=document.getElementById('lang');
+b.onclick=()=>{const d=document.documentElement,en=d.lang==='ar';d.lang=en?'en':'ar';d.dir=en?'ltr':'rtl';els.forEach(e=>e.textContent=en?e.dataset.en:e.dataset.ar);b.textContent=en?'العربية':'English'};
+document.getElementById('f').onsubmit=e=>{e.preventDefault();const t=e.target;location.href='mailto:info@example.com?subject='+encodeURIComponent(t.n.value)+'&body='+encodeURIComponent(t.m.value)};
+</script>
+</body>
+</html>
