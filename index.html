@@ -1,7 +1,8 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" translate="no">
 <head>
 <meta charset="utf-8">
+<meta name="google" content="notranslate">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>لبان للطاقة | Luban Energy</title>
 <link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
@@ -89,8 +90,8 @@ footer{background:#082a31;color:#e6d3b1;padding-block:2rem}
 </form>
 <address style="font-style:normal;margin-top:1.5rem">
 <p data-en="Sample address: Building 12, Al Khuwair, Muscat, Sultanate of Oman">عنوان تجريبي: مبنى 12، الخوير، مسقط، سلطنة عُمان</p>
-<p><span data-en="Sample phone numbers:">أرقام هاتف تجريبية:</span><br><bdi dir="ltr">+968 2400 0000</bdi><br><bdi dir="ltr">+968 9000 0000</bdi></p>
-<p data-en="info@example.com (sample email)">info@example.com (بريد تجريبي)</p>
+<p><span data-en="Sample phone numbers:">أرقام هاتف تجريبية:</span><br><bdi dir="ltr">+968 2461 7394</bdi><br><bdi dir="ltr">+968 9273 5816</bdi></p>
+<p data-en="Info@lubanenergy.com">Info@lubanenergy.com</p>
 </address>
 </section>
 </main>
@@ -101,7 +102,7 @@ const els=[...document.querySelectorAll('[data-en]')];
 els.forEach(e=>e.dataset.ar=e.textContent);
 const b=document.getElementById('lang');
 b.onclick=()=>{const d=document.documentElement,en=d.lang==='ar';d.lang=en?'en':'ar';d.dir=en?'ltr':'rtl';els.forEach(e=>e.textContent=en?e.dataset.en:e.dataset.ar);b.textContent=en?'العربية':'English'};
-document.getElementById('f').onsubmit=e=>{e.preventDefault();const t=e.target;location.href='mailto:info@example.com?subject='+encodeURIComponent(t.n.value)+'&body='+encodeURIComponent(t.m.value)};
+document.getElementById('f').onsubmit=e=>{e.preventDefault();const t=e.target;location.href='mailto:Info@lubanenergy.com?subject='+encodeURIComponent(t.n.value)+'&body='+encodeURIComponent(t.m.value)};
 </script>
 </body>
 </html>
